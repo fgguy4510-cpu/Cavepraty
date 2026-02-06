@@ -1,0 +1,5 @@
+{
+  "name": "Cave Party",
+  "description": "A multiplayer-style quiz simulation game set in a 2D zigzag cave. Build custom quizzes, host rooms with bots, and race to the finish through hallways and quiz nodes.",
+  "requestFramePermissions": []
+}
